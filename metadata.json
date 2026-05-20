@@ -1,0 +1,6 @@
+{
+  "name": "Mobile Web App",
+  "description": "A responsive PWA web application designed for mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
